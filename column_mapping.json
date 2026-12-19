@@ -1,0 +1,86 @@
+{
+  "emp_id": [
+    "emp_id",
+    "رقم الموظف",
+    "الرقم الوظيفي",
+    "كود الموظف",
+    "Employee ID",
+    "Emp_ID"
+  ],
+  "work_date": [
+    "work_date",
+    "تاريخ الدوام",
+    "التاريخ",
+    "تاريخ اليوم",
+    "Work Date",
+    "Date"
+  ],
+  "branch": [
+    "branch",
+    "الفرع",
+    "اسم الفرع",
+    "Branch"
+  ],
+  "department": [
+    "department",
+    "القسم",
+    "الإدارة",
+    "Department"
+  ],
+  "job_role": [
+    "job_role",
+    "المسمى الوظيفي",
+    "الوظيفة",
+    "الفئة الوظيفية",
+    "Job Role",
+    "Role"
+  ],
+  "attendance_status": [
+    "attendance_status",
+    "حالة الحضور",
+    "الحالة",
+    "حالة الدوام",
+    "Attendance Status",
+    "Status"
+  ],
+  "check_in_time": [
+    "check_in_time",
+    "وقت الحضور",
+    "بصمة الدخول",
+    "Check In",
+    "Check_In"
+  ],
+  "check_out_time": [
+    "check_out_time",
+    "وقت الانصراف",
+    "بصمة الخروج",
+    "Check Out",
+    "Check_Out"
+  ],
+  "delay_minutes": [
+    "delay_minutes",
+    "دقائق التأخير",
+    "التأخير (دقيقة)",
+    "التأخير",
+    "Delay Minutes"
+  ],
+  "overtime_hours": [
+    "overtime_hours",
+    "ساعات الإضافي",
+    "الإضافي (ساعة)",
+    "الإضافي",
+    "Overtime Hours"
+  ],
+  "biometric_source": [
+    "biometric_source",
+    "مصدر البصمة",
+    "جهاز البصمة",
+    "Biometric Source"
+  ],
+  "modified_by": [
+    "modified_by",
+    "المعدل بواسطة",
+    "معدل السجل",
+    "Modified By"
+  ]
+}

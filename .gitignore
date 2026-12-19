@@ -1,0 +1,13 @@
+# Onyx AI Governance Platform (V1) - Git Ignore
+storage/
+*.db
+*.db-wal
+*.db-shm
+*.enc
+*.key
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.env
+offline_wheels/
